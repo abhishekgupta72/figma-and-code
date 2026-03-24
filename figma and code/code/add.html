@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Transaction</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="add-bg">
+
+<div class="center-box">
+
+  <div class="card add-card p-4">
+
+    <h3 class="text-center mb-4">💰 Add Transaction</h3>
+
+    <div class="mb-3">
+      <label>Description</label>
+      <input id="desc" class="form-control" placeholder="e.g. Salary, Food">
+    </div>
+
+    <div class="mb-3">
+      <label>Amount</label>
+      <input id="amount" type="number" class="form-control" placeholder="Enter amount">
+    </div>
+
+    <div class="mb-3">
+      <label>Type</label>
+      <select id="type" class="form-control">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label>Date</label>
+      <input type="date" id="date" class="form-control">
+    </div>
+
+    <button onclick="addTransaction()" class="btn btn-success w-100 mb-2">
+      ➕ Add Transaction
+    </button>
+
+    <a href="index.html" class="btn btn-outline-dark w-100">⬅ Back</a>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

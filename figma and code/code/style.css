@@ -1,0 +1,225 @@
+/* GLOBAL */
+body {
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+/* GLASS CARD */
+.card {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  border: none;
+  padding: 0 9px;
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 12px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* HEADER */
+h3, h4, h5 {
+  font-weight: 600;
+}
+
+/* INPUTS */
+input, select {
+  border-radius: 10px !important;
+  padding: 10px;
+}
+
+/* TABLE */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-hover tbody tr {
+  transition: 0.2s;
+}
+
+.table-hover tbody tr:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+/* BADGES */
+.badge {
+  padding: 6px 10px;
+  border-radius: 10px;
+}
+
+/* CENTER SCREEN */
+.add-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e4ecf7, #f5f7fa);
+}
+
+/* CENTER BOX */
+.center-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD STYLE */
+.add-card {
+  width: 380px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* INPUT STYLE */
+.add-card input,
+.add-card select {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* LABEL */
+.add-card label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+/* HEADER CARD */
+.profile-header {
+  border-radius: 20px;
+  /* background: linear-gradient(135deg, #bcbfbc, #ffffff); */
+  color: rgb(8, 8, 8);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* BACKGROUND */
+.auth-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4CAF50, #2ecc71);
+}
+
+/* CENTER BOX */
+.center-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.auth-card {
+  width: 350px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* INPUT */
+.auth-card input {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* LABEL */
+.auth-card label {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+/* BUTTON */
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+
+
+/* STATS */
+.stat-box {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+/* BUTTON */
+.btn {
+  border-radius: 10px;
+}
+
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .add-card {
+    width: 90%;
+  }
+}
+
+/* CHART SIZE */
+.chart-small {
+  height: 300px;
+}
+
+.chart-big {
+  height: 300px;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ANIMATION */
+.card {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE FIRST */
+@media (max-width: 768px) {
+  .add-card {
+    width: 90%;
+  }
+  
+  .container {
+    padding: 10px;
+  }
+
+  h4 {
+    font-size: 18px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+}
